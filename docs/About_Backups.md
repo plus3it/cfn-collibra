@@ -1,6 +1,6 @@
 # Backups Overview
 
-The CloudFormation (CFn) template used to create the EC2s that host the Collibra service elements contains logic for setting up automated backups. When launching the `make_collibra_EC2-standalone.tmplt.json` CFn template, the configuration backup job is governed by way of the following parameters:
+The CloudFormation (CFn) template used to create the EC2s that host the Collibra service elements contains logic for setting up automated backups. When launching the `make_collibra-dgc_EC2-standalone.tmplt.json` CFn template, the configuration backup job is governed by way of the following parameters:
 
 * `BackupBucket`: The S3 bucket that will host Collibra backup data. This can be a dedicated bucket or not. Backup-files will be placed in the bucket's `Backups` "folder" (key).
 * `BackupSchedule`: When backup jobs should be performed. This value should be specified in `cronie` time-format (i.e., `min hr mo-dy mo wk-dy`).

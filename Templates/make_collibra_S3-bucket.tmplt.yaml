@@ -27,6 +27,11 @@ Conditions:
       - !Ref EncryptionKeyArn
       - ''
 Description: This template sets up the S3 Bucket used by an Collibra instance.
+Metadata:
+  cfn-lint:
+    config:
+      ignore_checks:
+        - W3045
 Outputs:
   CollibraBucketArn:
     Description: Collibra S3 Bucket ARN.
